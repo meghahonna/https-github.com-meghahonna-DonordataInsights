@@ -1,0 +1,2 @@
+# Workspace root marker (required for pnpm to treat this as a standalone project).
+# For local SDK development, use: pnpm link ../../packages/react
